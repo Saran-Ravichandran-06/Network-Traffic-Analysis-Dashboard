@@ -1,4 +1,4 @@
-# Network Traffic Monitoring Dashboard
+# NetAlyzer
 
 A real-time network packet analyzer with an interactive web dashboard. Captures live network traffic, computes statistics, and visualizes protocols, bandwidth, and device activity.
 
